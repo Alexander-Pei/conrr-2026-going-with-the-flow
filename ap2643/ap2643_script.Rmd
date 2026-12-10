@@ -6,7 +6,6 @@ date: "2026-12-10"
 
 ```{r}
 library("here")
-library(ggplot2)
 DATA <- readRDS(here("data","data.rds"))
 
 png(filename=here("ap2643","plot.png"),width=800,height=800,res=72*2)
