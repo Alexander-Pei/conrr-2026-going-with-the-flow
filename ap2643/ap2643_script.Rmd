@@ -9,11 +9,12 @@ library("here")
 library(ggplot2)
 DATA <- readRDS(here("data","data.rds"))
 
-
+png(filename=here("ap2643","plot.png"),width=800,height=800,res=72*2)
 boxplot(circumference ~ temperature, data=DATA,
         xlab="Temperature (C)",
         ylab="Circumference (inches)",
         main="Circumference of Trees by Temperature")
+dev.off()
 ```
 
 
