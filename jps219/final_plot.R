@@ -54,3 +54,4 @@ install.packages("patchwork")
 library(patchwork)
 
 final_plot <- plot1 + plot2
+ggsave("final_plot.png")
