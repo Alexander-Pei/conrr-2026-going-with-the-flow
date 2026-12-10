@@ -1,2 +1,3 @@
-# conrr-2026-going-with-the-flow
-ConRR 2026/27 Going with the flow repository
+# ConRR 2026/27 - Going with the flow
+
+Repository for Going with the flow practical
